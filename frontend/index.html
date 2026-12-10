@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UH Sugar Land Student Center | Home</title>
+  <style>
+    :root {
+      --uh-red: #C8102E;
+      --uh-dark-red: #960C22;
+      --uh-slate: #54585A;
+      --bg-light: #F8F9FA;
+      --text-dark: #222222;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background-color: var(--bg-light);
+      color: var(--text-dark);
+      line-height: 1.6;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    header {
+      background-color: var(--uh-red);
+      color: white;
+      padding: 1rem 2rem;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.15);
+    }
+
+    nav {
+      max-width: 1100px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .logo {
+      font-size: 1.4rem;
+      font-weight: bold;
+      letter-spacing: 0.5px;
+    }
+
+    .nav-links {
+      list-style: none;
+      display: flex;
+      gap: 1.5rem;
+      flex-wrap: wrap;
+    }
+
+    .nav-links a {
+      color: white;
+      text-decoration: none;
+      font-weight: 500;
+      padding: 0.4rem 0.75rem;
+      border-radius: 4px;
+      transition: background 0.2s;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      background-color: var(--uh-dark-red);
+    }
+
+    .hero {
+      background: linear-gradient(rgba(150, 12, 34, 0.85), rgba(200, 16, 46, 0.85)),
+                  url('https://uh.edu') center/cover no-repeat;
+      color: white;
+      text-align: center;
+      padding: 4.5rem 1.5rem;
+    }
+
+    .hero h1 {
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+    }
+
+    .hero p {
+      max-width: 650px;
+      margin: 0 auto 2rem;
+      font-size: 1.15rem;
+    }
+
+    .btn {
+      display: inline-block;
+      background-color: white;
+      color: var(--uh-red);
+      padding: 0.8rem 1.75rem;
+      font-weight: bold;
+      text-decoration: none;
+      border-radius: 5px;
+      transition: transform 0.2s, background 0.2s;
+    }
+
+    .btn:hover {
+      background-color: #f0f0f0;
+      transform: translateY(-2px);
+    }
+
+    main {
+      max-width: 1100px;
+      margin: 2.5rem auto;
+      padding: 0 1.5rem;
+      flex: 1;
+      width: 100%;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .card {
+      background: white;
+      padding: 1.75rem;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+      border-top: 4px solid var(--uh-red);
+    }
+
+    .card h2 {
+      color: var(--uh-red);
+      margin-bottom: 0.75rem;
+      font-size: 1.3rem;
+    }
+
+    .card p {
+      color: var(--uh-slate);
+      margin-bottom: 1.25rem;
+    }
+
+    .card a {
+      color: var(--uh-red);
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .card a:hover {
+      text-decoration: underline;
+    }
+
+    .panel {
+      background: white;
+      margin-top: 2rem;
+      padding: 1.5rem;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    }
+
+    .hours-box {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .contact-box h2 {
+      color: var(--uh-red);
+      margin-bottom: 0.5rem;
+      font-size: 1.25rem;
+    }
+
+    .contact-box a {
+      color: var(--uh-red);
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .contact-box a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      background-color: #222222;
+      color: #cccccc;
+      text-align: center;
+      padding: 1.25rem;
+      font-size: 0.9rem;
+      margin-top: auto;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <nav>
+      <div class="logo">UH Sugar Land Student Center</div>
+      <ul class="nav-links" id="dynamic-nav"></ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Welcome to the UH Sugar Land Student Center</h1>
+    <p>Your campus hub for study spaces, student organization meetings, dining, and campus resources in Sugar Land.</p>
+    <a href="roombooking.html" class="btn">Reserve a Study Room</a>
+  </section>
+
+  <main>
+    <div class="grid">
+      <div class="card">
+        <h2>Study &amp; Meeting Rooms</h2>
+        <p>Need a quiet space for group projects or student club meetings? Reserve a room online in seconds.</p>
+        <a href="roombooking.html">Book a Room &rarr;</a>
+      </div>
+
+      <div class="card">
+        <h2>Student FAQs</h2>
+        <p>Find quick answers about building hours, Wi-Fi access, printing stations, and reservation policies.</p>
+        <a href="FAQ.html">View FAQs &rarr;</a>
+      </div>
+
+      <div class="card">
+        <h2>Campus References</h2>
+        <p>Access helpful UH Sugar Land links, shuttle schedules, academic advising contacts, and sources.</p>
+        <a href="reference.html">Explore References &rarr;</a>
+      </div>
+    </div>
+
+    <div class="panel hours-box">
+      <div>
+        <strong>Building Hours:</strong> Monday – Friday: 7:00 AM – 9:00 PM | Saturday: 8:00 AM – 5:00 PM
+      </div>
+      <div>
+        <strong>Location:</strong> 14000 University Blvd, Sugar Land, TX 77479
+      </div>
+    </div>
+
+    <section class="panel contact-box" id="developer-contact">
+      <h2>Developer Contact</h2>
+      <p><strong>Developer:</strong> Dylan Bao-Lan Nguyen</p>
+      <p><strong>UH Email:</strong> <a href="mailto:dbnguyen22@uh.edu">dbnguyen22@uh.edu</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 University of Houston at Sugar Land — Student Center Web App</p>
+  </footer>
+
+  <script>
+    const navMenuItems = [
+      { label: 'Home', href: 'index.html' },
+      { label: 'Room Booking', href: 'roombooking.html' },
+      { label: 'FAQ', href: 'FAQ.html' },
+      { label: 'References', href: 'reference.html' }
+    ];
+
+    const navMenuEl = document.getElementById('dynamic-nav');
+    if (navMenuEl) {
+      const currentPage = window.location.pathname.split('/').pop() || 'index.html';
+      navMenuEl.innerHTML = navMenuItems
+        .map((item) => {
+          const activeAttr = currentPage === item.href ? ' class="active"' : '';
+          return `<li><a href="${item.href}"${activeAttr}>${item.label}</a></li>`;
+        })
+        .join('');
+    }
+  </script>
+  <script src="script.js"></script>
+</body>
+</html>
